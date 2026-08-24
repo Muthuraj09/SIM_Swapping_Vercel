@@ -10,6 +10,9 @@ build/
 .env.local
 .env.*.local
 
+# Keep the data folder (Excel DB for Vercel)
+!data/
+
 # IDE / Editor
 .vscode/
 .idea/
